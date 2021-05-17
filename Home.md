@@ -1,1 +1,1 @@
-Welcome to the pruebas-ghost wiki!
+Pruebas automatizadas Ghost
