@@ -64,9 +64,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Implementar la interfaz web según los mockups</td>
-<td>Porque permite implementar una aplicación según los detalles</td>
-<td>Hacer enfasis en los detalles de la vista y su implementación</td>
+<td>Revisar los escenarios de pruebas antes de desarrollarlos</td>
+<td>Porque permite desarrollarlos de manera mas eficientes</td>
+<td>Estudiar diferentes escenarios y aplicarles pruebas</td>
 </tr>
 </tbody>
 </table>
