@@ -18,9 +18,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Incluir en una sola rama diferentes features</td>
-<td>Porque la integración se hace más complicada</td>
-<td>Crear una rama por cada feature</td>
+<td>Dejar actividades para el fin de la estrega</td>
+<td>por que el tiempo no permite pulir los detalles</td>
+<td>Organizar las actividades desde la semana 1</td>
 </tr>
 </tbody>
 </table>
@@ -34,9 +34,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Profundizar en conocimientos de Angular y HTML</td>
-<td>Porque va a permitir realizar las asignaciones mucho más rápido</td>
-<td>Estudiar Angular y HTML</td>
+<td>Utilizar las herramientas en varios ejemplos aparte de los propuestos</td>
+<td>Me permite profundizar en el conocimiento adquirido en la herramienta</td>
+<td>plantear diferentes escenarios y proyectos para implementar las herramientas</td>
 </tr>
 </tbody>
 </table>
