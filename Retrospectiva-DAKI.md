@@ -18,9 +18,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Dejar actividades para el fin de la estrega</td>
-<td>por que el tiempo no permite pulir los detalles</td>
-<td>Organizar las actividades desde la semana 1</td>
+<td>Incluir en una sola rama diferentes features</td>
+<td>Porque la integración se hace más complicada</td>
+<td>Crear una rama por cada feature</td>
 </tr>
 </tbody>
 </table>
@@ -34,9 +34,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Utilizar las herramientas en varios ejemplos aparte de los propuestos</td>
-<td>Me permite profundizar en el conocimiento adquirido en la herramienta</td>
-<td>plantear diferentes escenarios y proyectos para implementar las herramientas</td>
+<td>Profundizar en conocimientos de Angular y HTML</td>
+<td>Porque va a permitir realizar las asignaciones mucho más rápido</td>
+<td>Estudiar Angular y HTML</td>
 </tr>
 </tbody>
 </table>
@@ -64,9 +64,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Revisar los escenarios de pruebas antes de desarrollarlos</td>
-<td>Porque permite desarrollarlos de manera mas eficientes</td>
-<td>Estudiar diferentes escenarios y aplicarles pruebas</td>
+<td>Implementar la interfaz web según los mockups</td>
+<td>Porque permite implementar una aplicación según los detalles</td>
+<td>Hacer enfasis en los detalles de la vista y su implementación</td>
 </tr>
 </tbody>
 </table>
@@ -82,20 +82,14 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Plantear mejor los nombres de los componentes.</td>
-<td>Algunos nombres de los componentes no son claros y no generan contexto en el desarrollo , llegando hasta crear confución.</td>
-<td>Realizar un análisis del contexto y uso del componente para poder asignar nombres mas acertados.</td>
+<td>Implementar escenarios sin definir los steps</td>
+<td>Porque de esa manera se extiende más el tiempo de codificación, pero cuando se definen primero, la codificación es más rápida</td>
+<td>Definir los casos y escenarios primero antes de implementarlos</td>
 </tr>
 <tr>
-<td>No validar mas a detalle los pull request</td>
-<td>En algunas ocaciónes la validación no fue estricta y pasaron errores en los test a master , generando mala puntuación.</td>
-<td>Realizar el proceso de validación de los pull request y ejecución de las pruebas</td>
 </tr>
-
-
 </tbody>
 </table>
-
 
 <table>
 <tbody>
@@ -105,9 +99,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Aprender y apropiar la accesibilidad a nivel de desarrollo</td>
-<td>Actualmente trabajo con entidades del estado y la necesidad de implementar estas practivas es importante y requerida.</td>
-<td>Colocar en practica las estrategias de accesibilidad y seguir profundizando en el tema.</td>
+<td>Planear mejor los escenarios E2E</td>
+<td>Para mejorar la robustes de los escenarios</td>
+<td>Definir pasos y escenarios que no dependan de los IDs.</td>
 </tr>
 </tbody>
 </table>
@@ -120,9 +114,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Reunión con el equipo al inicio de semana</td>
-<td>Nos de una claridad en las actividades y compromisos que debemos entregar en las iteraciones</td>
-<td>Continuar reuniéndonos con el equipo y mantener la comunicación continua en los grupos de la materia.</td>
+<td>Trabajo gradual durante la semana</td>
+<td>Porque no deja la carga para el final de la semana</td>
+<td>Continuar con el compromiso actual</td>
 </tr>
 </tbody>
 </table>
@@ -135,9 +129,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Pruebas unitarias</td>
-<td>Aunque el concepto de hacer las pruebas es conocido , en muchos casos no se realizan y la falta de practica me genero muchos inconvenientes al implementarlas.</td>
-<td>Continuar con el desarrollo de pruebas en componentes y servicios , para aumentar la cobertura </td>
+<td>Sustentar mejor en los videos de las entregas</td>
+<td>Para poder reflejar correctamente todo el esfuerzo realizado durante la semana</td>
+<td>Tener scrips de lo que se va a sustentar, para no olvidar detalles importantes a la hora de argumentar la entrega</td>
 </tr>
 
 ### Reflexión Integrante 4
