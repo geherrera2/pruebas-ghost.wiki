@@ -8,7 +8,7 @@
 
 <table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td>Entender y adquirir un poco más de habilidades en las herramientas de pruebas</td><td>Porque encuentro muy útil su aplicación</td><td>Estudiar y practicar más sobre determinadas herramientas</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
 
-### Reflexión Integrante 2
+### Reflexión Integrante 2 - Luis
 
 <table>
 <tbody>
@@ -71,7 +71,7 @@
 </tbody>
 </table>
 
-### Reflexión Integrante 3
+### Reflexión Integrante 3 - Manuel
 
 
 <table>
