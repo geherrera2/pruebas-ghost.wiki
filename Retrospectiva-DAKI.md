@@ -118,11 +118,6 @@
 <td>Porque no deja la carga para el final de la semana</td>
 <td>Continuar con el compromiso actual</td>
 </tr>
-</tbody>
-</table>
-
-<table>
-<tbody>
 <tr>
 <td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td>
 <td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td>
@@ -133,6 +128,9 @@
 <td>Para poder reflejar correctamente todo el esfuerzo realizado durante la semana</td>
 <td>Tener scrips de lo que se va a sustentar, para no olvidar detalles importantes a la hora de argumentar la entrega</td>
 </tr>
+</tbody>
+</table>
+
 
 ### Reflexión Integrante 4
 
@@ -145,17 +143,10 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Plantear mejor los nombres de los componentes.</td>
-<td>Algunos nombres de los componentes no son claros y no generan contexto en el desarrollo , llegando hasta crear confución.</td>
-<td>Realizar un análisis del contexto y uso del componente para poder asignar nombres mas acertados.</td>
+<td>Iniciar tarde las actividades dejándolas para el fin de semana </td>
+<td>Genera mucha carga el fin de semana y no se logra interiorizar los conceptos bien </td>
+<td>Programar actividades desde el inicio de semana</td>
 </tr>
-<tr>
-<td>No validar mas a detalle los pull request</td>
-<td>En algunas ocaciónes la validación no fue estricta y pasaron errores en los test a master , generando mala puntuación.</td>
-<td>Realizar el proceso de validación de los pull request y ejecución de las pruebas</td>
-</tr>
-
-
 </tbody>
 </table>
 
@@ -168,9 +159,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Aprender y apropiar la accesibilidad a nivel de desarrollo</td>
-<td>Actualmente trabajo con entidades del estado y la necesidad de implementar estas practivas es importante y requerida.</td>
-<td>Colocar en practica las estrategias de accesibilidad y seguir profundizando en el tema.</td>
+<td>Mejorar los conocimientos y conceptos de las pruebas</td>
+<td>Algunas veces se presentaban confusiones  con las diferentes pruebas y cual pertenecía al TNT.</td>
+<td>Revisar los contenidos las anticipadamente de las diferentes semanas para tener un contexto de los temas.</td>
 </tr>
 </tbody>
 </table>
@@ -183,9 +174,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Reunión con el equipo al inicio de semana</td>
-<td>Nos de una claridad en las actividades y compromisos que debemos entregar en las iteraciones</td>
-<td>Continuar reuniéndonos con el equipo y mantener la comunicación continua en los grupos de la materia.</td>
+<td>las reuniones  con el equipo al inicio de semana</td>
+<td>Programar la semana con el equipo ayuda a tener claro el alcance de las actividades y responsabilidades </td>
+<td>Programar en un calendario las reuniones </td>
 </tr>
 </tbody>
 </table>
@@ -198,9 +189,9 @@
 <td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td>
 </tr>
 <tr>
-<td>Pruebas unitarias</td>
-<td>Aunque el concepto de hacer las pruebas es conocido , en muchos casos no se realizan y la falta de practica me genero muchos inconvenientes al implementarlas.</td>
-<td>Continuar con el desarrollo de pruebas en componentes y servicios , para aumentar la cobertura </td>
+<td>Dividir el trabajo en la semana </td>
+<td>Para no acumular trabajo el fin de semana y poder tener entregas mas claras</td>
+<td>Programar actividades diarias de avance</td>
 </tr>
 
 </tbody>
@@ -210,6 +201,6 @@
 
     • Programar las reuniones con el equipo los lunes 1:45 para planificación de las actividades 
     • Programar reuniones de seguimiento Miercoles y Viernes a las 7.30 pm 
-    • Actualizar la información del kamban para tener mejor control y seguimiento de la actividades
-    • Realizar validación de la ejecución del proyecto y pruebas unitarias por cada integrante del equipo antes de enviar un pull request 
-    • Socializar los componentes desarrollados para posibles reutilizaciones por parte del equipo
+    • Socializar los avances con el equipo de desarrollo 
+
+
