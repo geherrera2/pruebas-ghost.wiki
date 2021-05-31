@@ -132,7 +132,7 @@
 </table>
 
 
-### Reflexión Integrante 4
+### Reflexión Integrante 4 -German Herrera
 
 
 <table>
@@ -200,7 +200,7 @@
 ### Acciones concretas para la siguiente iteración
 
     • Programar las reuniones con el equipo los lunes 1:45 para planificación de las actividades 
-    • Programar reuniones de seguimiento Miercoles y Viernes a las 7.30 pm 
+    • Programar reuniones de seguimiento Miércoles y Viernes a las 7.30 pm 
     • Socializar los avances con el equipo de desarrollo 
 
 
